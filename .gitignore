@@ -1,0 +1,39 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# ===== استثناءات خاصة بهذا المشروع =====
+
+# حزم النشر ونسخ قاعدة البيانات:
+# تحتوي على production.env (بيانات اعتماد الخادم) ونسخ SQL فيها بيانات
+# شخصية (استمارات المسح الأمني، حسابات المستخدمين) وأرشيفات بمئات الميجابايت.
+/_deploy
+
+# الملفات التي يرفعها المستخدمون والزوار (صور، سير ذاتية للمتقدمين، مرفقات):
+# محتوى وبيانات شخصية — لا يُنسخ في المستودع، ويُنشأ المجلد تلقائياً عند الرفع.
+/public/uploads
+
+# نسخ احتياطية محلية
+*.bak
+*.sql.gz
